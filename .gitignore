@@ -4,3 +4,6 @@ todo.html
 *.png
 *.zip
 node_modules/
+# Chrome-specific.
+*.crx
+*.pem
