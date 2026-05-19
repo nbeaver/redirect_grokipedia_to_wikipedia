@@ -1,4 +1,6 @@
 bookmarks.html
 readme.html
 todo.html
+*.png
 *.zip
+node_modules/
