@@ -4,6 +4,7 @@ todo.html
 *.png
 *.zip
 node_modules/
+device.txt
 # Chrome-specific.
 *.crx
 *.pem

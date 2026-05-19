@@ -5,6 +5,7 @@ ICON_SVG:=icons/icon.svg
 ICONS:=$(ICON_PNG) $(ICON_SVG)
 INKSCAPE:=icons/icon.inkscape.svg
 JS:=redirect.js
+DEVICE:=$(shell cat device.txt)
 
 .PHONY : all
 all : $(ZIP)
@@ -45,7 +46,8 @@ update-npm:
 
 .PHONY: web-ext-run
 web-ext-run :
-	npm exec -- web-ext run
+	#npm exec -- web-ext run
+	npm exec -- web-ext run -t firefox-android --adb-device $(DEVICE) --firefox-apk org.mozilla.fenix
 
 .PHONY: web-ext-build
 web-ext-build :
