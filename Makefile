@@ -33,7 +33,7 @@ lint-js:
 .PHONY: install-npm
 install-npm:
 	npm clean-install
-	# npm install web-ext eslint
+	# npm install web-ext eslint globals
 
 .PHONY: outdated-npm
 outdated-npm:
