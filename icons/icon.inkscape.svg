@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="64"
+   height="64"
+   viewBox="0 0 16.933333 16.933333"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   sodipodi:docname="icon.inkscape.svg"
+   inkscape:export-filename="icon_plain.png"
+   inkscape:export-xdpi="48"
+   inkscape:export-ydpi="48"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     showgrid="false"
+     inkscape:zoom="9.5144352"
+     inkscape:cx="18.182897"
+     inkscape:cy="36.838761"
+     inkscape:window-width="2190"
+     inkscape:window-height="1427"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs2" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;fill:#000000;stroke-width:0.264583"
+       x="1.3159126"
+       y="9.8350191"
+       id="text113"><tspan
+         sodipodi:role="line"
+         id="tspan111"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.64444px;font-family:'Humor Sans';-inkscape-font-specification:'Humor Sans';stroke-width:0.264583"
+         x="1.3159126"
+         y="9.8350191">Grok</tspan></text>
+    <circle
+       style="fill:#d40000;fill-opacity:0;stroke:#d40000;stroke-width:1.05833;stroke-dasharray:none;stroke-opacity:1"
+       id="path331"
+       cx="8.347909"
+       cy="8.3152132"
+       r="7.3608117" />
+    <path
+       style="fill:#d40000;fill-opacity:0;stroke:#d40000;stroke-width:1.05833;stroke-dasharray:none;stroke-opacity:1"
+       d="M 3.0300535,3.2974941 13.487833,13.590269"
+       id="path1480"
+       sodipodi:nodetypes="cc" />
+  </g>
+</svg>
