@@ -45,15 +45,18 @@ update-npm:
 
 .PHONY: web-ext-run
 web-ext-run :
-	web-ext run
+	npm exec -- web-ext run
 
 .PHONY: web-ext-build
 web-ext-build :
-	web-ext build
+	npm exec -- web-ext build
 
 .PHONY: web-ext-lint
 web-ext-lint :
-	web-ext lint
+	npm exec -- web-ext lint
+
+.PHONY: lint-web-ext
+lint-web-ext: web-ext-lint
 
 # "When using a program such as Inkscape to create SVG, save your file as a
 # 'plain SVG'. Firefox isn't guaranteed to handle special namespaces and may
