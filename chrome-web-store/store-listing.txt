@@ -1,0 +1,36 @@
+Title from package
+Redirect Grokipedia to Wikipedia
+
+Summary from package
+Redirect pages opened in Grokipedia to the corresponding page in Wikipedia.
+
+Description:
+This extension redirects pages opened in Grokipedia to Wikipedia instead.
+
+Category:
+Productivity / Tools
+
+Language:
+English (United States)
+
+Screenshots:
+Up to a maximum of 5
+1280x800 or 640x400
+JPEG or 24-bit PNG (no alpha)
+At least one is required
+
+Homepage URL:
+
+
+Support URL:
+
+ID:
+paoajelmedjdekcjnjhojljokidakpmh
+
+Single purpose description:
+This extension redirects pages opened in Grokipedia to Wikipedia instead.
+
+Host permission justification:
+Required for redirect, only applies to grokipedia.com
+
+Data usage: none
