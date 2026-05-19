@@ -19,6 +19,13 @@ readme.html : readme.rst
 todo.html : todo.md
 	cmark $< > $@
 
+.PHONY: format
+format:
+	format_json -i 2 manifest.json
+
+.PHONY: eslint
+eslint: lint-js
+
 .PHONY: lint-js
 lint-js:
 	npm exec -- eslint "**/*.js"
