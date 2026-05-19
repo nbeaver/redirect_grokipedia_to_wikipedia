@@ -28,11 +28,10 @@
      "world": "ISOLATED"
    }
   ],
-  "permissions": [
-    "https://*.grokipedia.com/*",
-    "webNavigation"
+  "host_permissions": [
+    "https://*.grokipedia.com/*"
   ],
-  "browser_action": {
+  "action": {
     "default_icon": "icons/icon128.png",
     "default_title": "Redirect Grokipedia to Wikipedia."
   }
