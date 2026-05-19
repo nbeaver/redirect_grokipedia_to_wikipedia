@@ -11,6 +11,14 @@
     "96":  "icons/icon96.png",
     "128": "icons/icon128.png"
   },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{d9982ebc-1dc0-4b96-9395-11b92f4c3942}",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
   "content_scripts": [
    {
      "matches": ["https://*.grokipedia.com/page/*"],
