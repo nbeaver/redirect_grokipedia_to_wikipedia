@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "eslint": "^10.4.0",
+    "globals": "^17.6.0",
+    "web-ext": "^10.1.0"
+  }
+}
