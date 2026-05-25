@@ -6,6 +6,7 @@ ICONS:=$(ICON_PNG) $(ICON_SVG)
 INKSCAPE:=icons/icon.inkscape.svg
 JS:=redirect.js
 DEVICE:=$(shell cat device.txt)
+IGNORE:=LICENSE.txt Makefile chrome-web-store/ device.txt eslint.config.mjs icons/icon.inkscape.svg $(wildcard *.link.html) package-lock.json package.json product-page/ readme.rst
 
 .PHONY : all
 all : $(ZIP)
@@ -51,7 +52,7 @@ web-ext-run :
 
 .PHONY: web-ext-build
 web-ext-build :
-	npm exec -- web-ext build
+	npm exec -- web-ext build --ignore-files $(IGNORE)
 
 .PHONY: web-ext-lint
 web-ext-lint :
