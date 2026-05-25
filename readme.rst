@@ -1,3 +1,6 @@
+Description:
+A webextension that redirects Grokipedia to Wikipedia
+
 This addon redirects Grokipedia URLs to the corresponding Wikipedia page.
 For example, it will redirect this page:
 
