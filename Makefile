@@ -52,7 +52,7 @@ web-ext-run :
 
 .PHONY: web-ext-build
 web-ext-build :
-	npm exec -- web-ext build --ignore-files $(IGNORE)
+	npm exec -- web-ext build --overwrite-dest --ignore-files $(IGNORE)
 
 .PHONY: web-ext-lint
 web-ext-lint :
